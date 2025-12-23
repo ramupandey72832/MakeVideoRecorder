@@ -105,27 +105,6 @@ public class BackgroundRecordService extends LifecycleService {
             }
         }, ContextCompat.getMainExecutor(this));
     }
-    // androidx.camera.video.PendingRecording pendingRecording = null;
-    // private void startImmediateRecording(@NonNull Recorder recorder) {
-    //     try {
-    //         java.io.File file = new java.io.File(getExternalFilesDir(null), "record_" + System.currentTimeMillis() + ".mp4");
-    //         androidx.camera.video.FileOutputOptions outputOptions = new androidx.camera.video.FileOutputOptions.Builder(file).build();
-    //         currentRecording = recorder.prepareRecording(this, outputOptions);
-    //         if (checkSelfPermission(android.Manifest.permission.RECORD_AUDIO) == android.content.pm.PackageManager.PERMISSION_GRANTED) {
-    //             pendingRecording = pendingRecording.withAudioEnabled();
-    //         }
-    //         pendingRecording.start(ContextCompat.getMainExecutor(this), videoRecordEvent -> {
-    //             if (videoRecordEvent instanceof androidx.camera.video.VideoRecordEvent.Start) {
-    //                 Log.i(TAG, "Recording started");
-                    
-    //             } else if (videoRecordEvent instanceof androidx.camera.video.VideoRecordEvent.Finalize) {
-    //                 Log.i(TAG, "Recording finalized");
-    //             }
-    //         });
-    //     } catch (Exception e) {
-    //         Log.e(TAG, "Failed to start recording", e);
-    //     }
-    // }
 
     private void startImmediateRecording(@NonNull Recorder recorder) {
     try {

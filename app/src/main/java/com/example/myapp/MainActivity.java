@@ -80,8 +80,6 @@ public class MainActivity extends AppCompatActivity {
         } else {
             requestRequiredPermissions();
         }
-
-        // requestRequiredPermissions();
     }
 
     // Checks if the background service is currently active
